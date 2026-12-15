@@ -1,0 +1,49 @@
+{
+  "id": "ref-92",
+  "title": "穹顶施工 · 从外缘接近",
+  "collection": "global",
+  "space": "结构",
+  "move": "推进",
+  "place": "智利 · 施工现场",
+  "at": "原片约 00:06 起 · March of progress",
+  "how": "从工地外围接近半球形骨架，基座与外部道路同时可见。",
+  "rhythm": "在塔吊离开结构中心后再接细部，保留建造尺度。",
+  "preview_type": "原片节选",
+  "is_source_excerpt": true,
+  "source_url": "https://www.eso.org/public/videos/potw2427a/",
+  "studio_path": "studio.html?move=推进",
+  "en": "March of progress",
+  "credit": "G. Hüdepohl (atacamaphoto.com)/ESO. Music: Jon Kennedy. Acknowledgements: CIMOLAI",
+  "credit_links": [
+    {
+      "text": "atacamaphoto.com",
+      "url": "https://atacamaphoto.com/"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_start_approx_s": 6,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "changes": "静音节选、叠加署名、H.264 转码",
+  "page_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/#play/ref-92",
+  "mp4_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-92.mp4",
+  "mp4_path": "media/ref-92.mp4",
+  "api_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/api/ref-92.json",
+  "poster_path": "media/ref-92.jpg",
+  "poster_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-92.jpg",
+  "studio_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/studio.html?move=推进",
+  "plan_url": null,
+  "plan_path": null,
+  "sha256": "e5005bfc7ba8b650dc1322c8fae1150615c7e1d7db1aaa4b445f787ebf9bce61",
+  "bytes": 3877776,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio": false,
+  "duration_s": 7.16,
+  "fps": 25.0,
+  "frames": 179
+}

@@ -1,0 +1,10 @@
+# 建筑运镜工作台 · Architecture Camera Motion Lab
+
+公开只读的静态 HTTP 接口，无需账号、密钥、页面操作或执行脚本。
+
+- [影片索引](https://dashizhihuan2018-source.github.io/camera-motion-lab/api/catalog.json) — GET 返回 UTF-8 JSON。按 items 中的 space、move、place、collection、preview_type 筛选。collection 为 global 或 seu。is_source_excerpt=true 只选真实来源节选。相同出处的不同段落由 id 和 source_start_approx_s 区分。
+- [单镜数据](https://dashizhihuan2018-source.github.io/camera-motion-lab/api/ref-139.json) — GET api/{id}.json。id 是稳定字符串，请保留前导零。标题、机位说明、节奏、来源、署名、变更和许可均可直接读取。
+- [直接看片](https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-139.mp4) — GET mp4_url，视频为 1920×1080 H.264 静音 MP4。下载后按 bytes 和 sha256 校验。page_url 为人类观看页，source_url 为参考出处。请勿将两者当作 MP4。
+- [分镜示例](https://dashizhihuan2018-source.github.io/camera-motion-lab/api/seu-02.plan.json) — plan_url 非空时可直接读取工作台练习分镜。每个 keys 元组为 [相机 X,Y,Z,目标 X,Y,Z]，米制，+Y 向上，-Z 向前，fov 为垂直视角度数。实际影片的拍摄参数没有反推。无分镜时该值为 null。
+- 离线时，从解压根目录读取 api/catalog.json，以 mp4_path、poster_path 和 plan_path 解析本地文件。
+- 遵循每条素材的 credit、license、license_url、changes 和 source_url。保留署名和修改说明，带 SA 的改编按对应许可提供。站内电影练习仅演示空间运动，不是原片。校园分镜均为模拟，不能作为完成影片。

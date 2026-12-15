@@ -33,18 +33,22 @@ function marker(kind=plan.diagram){
   block(i*2,-.022,0,.014,.01,50,dark);
   block(0,-.022,i*2,50,.01,.014,dark)
  }
- if(kind===0||kind===3||kind===-1){
-  for(let j=0;j<4;j++)disc(12-j*.38,.03+j*.08,.09,stone);
-  disc(10.5,.31,.06,mat(0x1b5362));ring(10.5,.37,lit);
-  for(let i=0;i<9;i++)ring(1+i,.35,i%3?dark:aqua,.013);
-  for(let i=0;i<28;i++){
-   const a=i*Math.PI/14;
-   const p=t=>V(Math.sin(a)*(5-3*t),.35+8*t*(1-t),Math.cos(a)*(5-3*t));
-   const curve=new T.CatmullRomCurve3(Array.from({length:11},(_,j)=>p(j/10)));
-   mesh(g,new T.TubeGeometry(curve,20,.027,5,false),aqua)
+ if(kind===3){
+  for(let j=0;j<12;j++){
+   const h=j*1.7;
+   for(let d of [-1,1]){
+    block(d*3,h,0,1.6,.3,7.6);block(0,h,d*3,4.4,.3,1.6);
+    block(d*2.2,h+.48,0,.04,.05,4.5,lit);block(0,h+.48,d*2.2,4.45,.05,.05,lit)
+   }
   }
-  for(let i=0;i<7;i++)ring(.6-i*.04,.6+i*.94,i===6?lit:aqua);
-  rod(g,V(),V(0,6.3,0),.034,lit);mesh(g,new T.OctahedronGeometry(.38),lit,V(0,3,0))
+  block(0,.1,0,1,.15,1,lit)
+ }else if(kind===0){
+  for(let k=0;k<6;k++){
+   block(-3,k*2,0,10,.32,5);block(-3,k*2+.94,-1,9,1.65,2,dark);
+   block(-3,k*2+.34,2.4,10,.085,.09,lit);
+   for(let x=-7;x<=1;x+=2)block(x,k*2+1,1.8,.21,2,.2)
+  }
+  for(let k=0;k<5;k++)block(3,.18*k,3,5-k*.4,.18,8-k*.6)
  }else if(kind===1||kind===4||kind===7){
   const width=kind===4?3.7:2.8;
   for(let i=-5;i<=5;i++){

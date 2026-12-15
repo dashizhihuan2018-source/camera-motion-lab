@@ -1,0 +1,49 @@
+{
+  "id": "ref-108",
+  "title": "独立圆塔 · 屋面开口",
+  "collection": "global",
+  "space": "立面",
+  "move": "环绕",
+  "place": "智利 · 拉西拉",
+  "at": "原片约 01:37 起 · Drone flight over La Silla Observatory",
+  "how": "圆筒塔身和穹顶上的竖向开口一起转入视野。",
+  "rhythm": "把竖向缝隙作为转动参照，解决对称建筑难以判断方向的问题。",
+  "preview_type": "原片节选",
+  "is_source_excerpt": true,
+  "source_url": "https://www.eso.org/public/videos/lasilla-drone-2019/",
+  "studio_path": "studio.html?move=环绕",
+  "en": "Drone flight over La Silla Observatory",
+  "credit": "G. Hüdepohl (atacamaphoto.com)/ESO",
+  "credit_links": [
+    {
+      "text": "atacamaphoto.com",
+      "url": "http://atacamaphoto.com"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_start_approx_s": 97,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "changes": "静音节选、叠加署名、H.264 转码",
+  "page_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/#play/ref-108",
+  "mp4_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-108.mp4",
+  "mp4_path": "media/ref-108.mp4",
+  "api_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/api/ref-108.json",
+  "poster_path": "media/ref-108.jpg",
+  "poster_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-108.jpg",
+  "studio_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/studio.html?move=环绕",
+  "plan_url": null,
+  "plan_path": null,
+  "sha256": "e6a25faaf412e244703ed5a33c458d47474f6e50ee27c2d1dce10d81c4796125",
+  "bytes": 3264118,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio": false,
+  "duration_s": 5.96,
+  "fps": 25.0,
+  "frames": 149
+}

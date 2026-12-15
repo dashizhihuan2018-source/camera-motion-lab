@@ -1,6 +1,6 @@
 // Orthographic motion diagrams. All structures are procedural drafting aids.
 const seq=(n,f)=>Array.from({length:n},(_,j)=>f(j)).join('');
-function diagram(type=0,hero=false){
+function diagram(type=0,hero=true){
  const c=hero?'#ffa357':['#71ddcf','#ffad66','#a8b4ff'][type%3],id=hero?'main':'diagram'+type;
  const line=(d,color,w=1,more='')=>'<path d="'+d+'" stroke="'+color+'" stroke-width="'+w+'" fill="none" '+more+'/>';
  const oval=(x,y,r,h,fill,stroke='none',attr='')=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+r+'" ry="'+h+'" fill="'+fill+'" stroke="'+stroke+'" '+attr+'/>';
@@ -22,18 +22,6 @@ function diagram(type=0,hero=false){
   });
   track='M115 179 C63 269 283 396 520 354 S746 197 648 136';
   back=line('M648 136 Q416 -16 115 179',c,1.5,'stroke-dasharray="6 7" opacity=".55"');
- }else if([0,3].includes(type)){
-  structure=base(236,259,9)+oval(400,258,223,79,'#1d383c','#73aaa9')+seq(10,j=>oval(400,258,20+j*20,7+j*7,'none','#527373'))+seq(25,i=>line('M400 260q'+(i-12)*8+' '+(-400+Math.abs(12-i)*21)+' '+(i-12)*12+' 0',i%2?'#cdf0ed':'#6da6b4',2.5))+oval(400,258,8,3,c);
-  track=type===0?'M90 282 Q402 415 706 241':'M197 51 Q272 97 380 178';
- }else if([1,4,7].includes(type)){
-  structure=seq(8,i=>{
-   let x=400-i*16,y=202+i*23,s=.45+i*.1,w=122,h=212;
-   return '<g transform="translate('+x+' '+y+') scale('+s+')"><path d="M-122 0V-212H122V0M-122 -204H122" stroke="#222a32" fill="none" stroke-width="25"/>'+line('M-122 0V-212H122V0','#a3a9ac',13)+line('M-128 -218H128','#e8edf0',3)+'</g>'
-  });
-  track=type===7?'M94 320 Q390 388 691 280':'M142 359 Q305 265 488 131';
- }else{
-  structure=base(210,262,9)+seq(15,i=>base(144-i*2,250-i*9,6))+oval(400,124,70,25,'#282e34','#e1dedd');
-  track=type===2?'M108 143 C-40 334 576 479 683 193':type===5?'M157 223 Q412 268 688 146':'M377 281 Q563 246 660 63';
  }
  const svg='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" aria-hidden="true"><defs><linearGradient id="'+id+'"><stop stop-color="#566370"/><stop offset=".35" stop-color="#c5cdd2"/><stop offset=".77" stop-color="#636972"/><stop offset="1" stop-color="#30373e"/></linearGradient><radialGradient id="'+id+'fade"><stop stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient><mask id="'+id+'mask"><ellipse cx="400" cy="231" rx="410" ry="205" fill="url(#'+id+'fade)"/></mask></defs>'+
  (hero?'':'<rect width="800" height="420" fill="#161a1e"/>')+
@@ -41,7 +29,7 @@ function diagram(type=0,hero=false){
  seq(5,i=>oval(400,253,200+i*54,72+i*19,'none','#afbecc','stroke-dasharray="4 7"'))+'</g>'+
  line('M400 40V372M30 260H760','#a8b4bf',1,'opacity=".3" stroke-dasharray="4 8"')+back+structure+
  line(track,c,hero?3:5,hero?'id="orbit"':'')+
- (hero?'<g id="pins"/><g id="moving"></g><g font-family="monospace" letter-spacing="1.6" font-size="13" fill="#bcbcbc"><text x="80" y="115">A / 00</text><text x="630" y="112">B / 95</text><path d="M112 124v42M653 119v11" stroke="#74777c"/></g>':'<text x="35" y="48" font-family="monospace" font-size="20" letter-spacing="2" fill="'+c+'">CAM / 0'+(type+1)+'</text><text x="761" y="385" text-anchor="end" font-family="monospace" font-size="22" fill="#afb5bb">'+studies[type].shot.frames+' F</text>')+'</svg>';
+ (hero?'<g id="pins"/><g id="moving"></g><g font-family="monospace" letter-spacing="1.6" font-size="13" fill="#bcbcbc"><text x="80" y="115">A / 00</text><text x="630" y="112">B / 95</text><path d="M112 124v42M653 119v11" stroke="#74777c"/></g>':'')+'</svg>';
  return svg;
 }
 const by=id=>document.getElementById(id);

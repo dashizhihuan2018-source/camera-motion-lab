@@ -1,0 +1,49 @@
+{
+  "id": "ref-22",
+  "title": "暮色立面 · 轮廓分离",
+  "collection": "global",
+  "space": "立面",
+  "move": "横移",
+  "place": "智利 · 帕拉纳尔",
+  "at": "原片约 01:47 起 · Drone flight over Paranal",
+  "how": "侧看暗色楼体从发亮的地平线上错开，细塔成为远景标尺。",
+  "rhythm": "先辨认屋顶轮廓，再引入天空亮部。适合建筑黄昏收尾。",
+  "preview_type": "原片节选",
+  "is_source_excerpt": true,
+  "source_url": "https://www.eso.org/public/videos/paranal-droneaerial2016a/",
+  "studio_path": "studio.html?move=横移",
+  "en": "Drone flight over Paranal",
+  "credit": "ESO/ G. Hüdepohl",
+  "credit_links": [
+    {
+      "text": "G. Hüdepohl",
+      "url": "http://www.atacamaphoto.com/"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_start_approx_s": 107,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "changes": "静音节选、叠加署名、H.264 转码",
+  "page_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/#play/ref-22",
+  "mp4_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-22.mp4",
+  "mp4_path": "media/ref-22.mp4",
+  "api_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/api/ref-22.json",
+  "poster_path": "media/ref-22.jpg",
+  "poster_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-22.jpg",
+  "studio_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/studio.html?move=横移",
+  "plan_url": null,
+  "plan_path": null,
+  "sha256": "07c6f70e0594dc6dde46684a9cbef5d24aac3d08517c16d156c8754f83147091",
+  "bytes": 4878390,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio": false,
+  "duration_s": 8.0,
+  "fps": 25.0,
+  "frames": 200
+}

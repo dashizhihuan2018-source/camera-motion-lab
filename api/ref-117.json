@@ -1,0 +1,49 @@
+{
+  "id": "ref-117",
+  "title": "圆形屋盖 · 中心网架",
+  "collection": "global",
+  "space": "结构",
+  "move": "俯视",
+  "place": "智利 · 施工现场",
+  "at": "原片约 02:20 起 · March of progress",
+  "how": "在穹顶正上方观察圆环内的方形支架和放射构件。",
+  "rhythm": "保住几何中心，利用外围旋转判断方向。适合从总图切到桁架节点。",
+  "preview_type": "原片节选",
+  "is_source_excerpt": true,
+  "source_url": "https://www.eso.org/public/videos/potw2427a/",
+  "studio_path": "studio.html?move=升起",
+  "en": "March of progress",
+  "credit": "G. Hüdepohl (atacamaphoto.com)/ESO. Music: Jon Kennedy. Acknowledgements: CIMOLAI",
+  "credit_links": [
+    {
+      "text": "atacamaphoto.com",
+      "url": "https://atacamaphoto.com/"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_start_approx_s": 140,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "changes": "静音节选、叠加署名、H.264 转码",
+  "page_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/#play/ref-117",
+  "mp4_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-117.mp4",
+  "mp4_path": "media/ref-117.mp4",
+  "api_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/api/ref-117.json",
+  "poster_path": "media/ref-117.jpg",
+  "poster_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-117.jpg",
+  "studio_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/studio.html?move=升起",
+  "plan_url": null,
+  "plan_path": null,
+  "sha256": "6b9bb8001802bc52a1e8c5e957f77b1f9be82d65e9cc3395c9b63142380cfb83",
+  "bytes": 3738757,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio": false,
+  "duration_s": 7.16,
+  "fps": 25.0,
+  "frames": 179
+}

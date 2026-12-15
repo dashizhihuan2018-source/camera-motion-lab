@@ -1,0 +1,49 @@
+{
+  "id": "ref-13",
+  "title": "拉西拉 · 山脊组团",
+  "collection": "global",
+  "space": "总图",
+  "move": "俯视",
+  "place": "智利 · 拉西拉",
+  "at": "原片约 02:09 起 · Drone flight over La Silla Observatory",
+  "how": "沿纵向道路看白色建筑在山脊上逐次排开。",
+  "rhythm": "让道路从下沿引入，落在建筑最密集处。适合线性园区总图。",
+  "preview_type": "原片节选",
+  "is_source_excerpt": true,
+  "source_url": "https://www.eso.org/public/videos/lasilla-drone-2019/",
+  "studio_path": "studio.html?move=升起",
+  "en": "Drone flight over La Silla Observatory",
+  "credit": "G. Hüdepohl (atacamaphoto.com)/ESO",
+  "credit_links": [
+    {
+      "text": "atacamaphoto.com",
+      "url": "http://atacamaphoto.com"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_start_approx_s": 129,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "changes": "静音节选、叠加署名、H.264 转码",
+  "page_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/#play/ref-13",
+  "mp4_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-13.mp4",
+  "mp4_path": "media/ref-13.mp4",
+  "api_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/api/ref-13.json",
+  "poster_path": "media/ref-13.jpg",
+  "poster_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-13.jpg",
+  "studio_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/studio.html?move=升起",
+  "plan_url": null,
+  "plan_path": null,
+  "sha256": "8a13ef4c8095c5e5076b95b25ca6eaaf366635408807b3a027c43a590a2ef868",
+  "bytes": 6315944,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio": false,
+  "duration_s": 8.0,
+  "fps": 25.0,
+  "frames": 200
+}

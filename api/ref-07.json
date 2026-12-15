@@ -1,0 +1,49 @@
+{
+  "id": "ref-07",
+  "title": "帕拉纳尔 · 立面间的透光",
+  "collection": "global",
+  "space": "立面",
+  "move": "横移",
+  "place": "智利 · 帕拉纳尔",
+  "at": "原片约 01:30 起 · Drone flight over Paranal",
+  "how": "太阳从相邻建筑之间显露，前排屋角与远排立面横向分离。",
+  "rhythm": "控制横移速度，让明亮缝隙只打开一拍。适合连排楼栋。",
+  "preview_type": "原片节选",
+  "is_source_excerpt": true,
+  "source_url": "https://www.eso.org/public/videos/paranal-droneaerial2015a/",
+  "studio_path": "studio.html?move=横移",
+  "en": "Drone flight over Paranal",
+  "credit": "ESO/ Liam Young",
+  "credit_links": [
+    {
+      "text": "Liam Young",
+      "url": "http://www.unknownfieldsdivision.com/"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_start_approx_s": 90,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "changes": "静音节选、叠加署名、H.264 转码",
+  "page_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/#play/ref-07",
+  "mp4_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-07.mp4",
+  "mp4_path": "media/ref-07.mp4",
+  "api_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/api/ref-07.json",
+  "poster_path": "media/ref-07.jpg",
+  "poster_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-07.jpg",
+  "studio_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/studio.html?move=横移",
+  "plan_url": null,
+  "plan_path": null,
+  "sha256": "1cb8dcde8a04b0bef8941dc52a00eae4273dc953ae11d515f7eb3530b5996f6a",
+  "bytes": 6300511,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio": false,
+  "duration_s": 8.0,
+  "fps": 25.0,
+  "frames": 200
+}

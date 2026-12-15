@@ -1,0 +1,49 @@
+{
+  "id": "ref-116",
+  "title": "圆形基座 · 环梁与支撑",
+  "collection": "global",
+  "space": "结构",
+  "move": "环绕",
+  "place": "智利 · 施工现场",
+  "at": "原片约 01:10 起 · March of progress",
+  "how": "斜向俯看外圈支撑，塔吊与背后的环梁产生明显视差。",
+  "rhythm": "保持小角度回转，读清基座、外圈和屋架的连接关系。",
+  "preview_type": "原片节选",
+  "is_source_excerpt": true,
+  "source_url": "https://www.eso.org/public/videos/potw2427a/",
+  "studio_path": "studio.html?move=环绕",
+  "en": "March of progress",
+  "credit": "G. Hüdepohl (atacamaphoto.com)/ESO. Music: Jon Kennedy. Acknowledgements: CIMOLAI",
+  "credit_links": [
+    {
+      "text": "atacamaphoto.com",
+      "url": "https://atacamaphoto.com/"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_start_approx_s": 70,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "changes": "静音节选、叠加署名、H.264 转码",
+  "page_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/#play/ref-116",
+  "mp4_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-116.mp4",
+  "mp4_path": "media/ref-116.mp4",
+  "api_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/api/ref-116.json",
+  "poster_path": "media/ref-116.jpg",
+  "poster_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-116.jpg",
+  "studio_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/studio.html?move=环绕",
+  "plan_url": null,
+  "plan_path": null,
+  "sha256": "57c8a44da9467cc4c9b5112ae903d14f41bb4d06962a78ab9f7605c208c70c35",
+  "bytes": 3826196,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio": false,
+  "duration_s": 7.16,
+  "fps": 25.0,
+  "frames": 179
+}

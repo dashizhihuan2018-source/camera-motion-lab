@@ -1,0 +1,49 @@
+{
+  "id": "ref-107",
+  "title": "山脊天文台 · 单体与背后群楼",
+  "collection": "global",
+  "space": "总图",
+  "move": "推进",
+  "place": "智利 · 拉西拉",
+  "at": "原片约 00:13 起 · Drone flight over La Silla Observatory",
+  "how": "近处白色圆顶逐渐放大，后方建筑仍能沿山脊辨认。",
+  "rhythm": "保持地平线平稳，由单体视差带出组团的前后顺序。",
+  "preview_type": "原片节选",
+  "is_source_excerpt": true,
+  "source_url": "https://www.eso.org/public/videos/lasilla-drone-2019/",
+  "studio_path": "studio.html?move=推进",
+  "en": "Drone flight over La Silla Observatory",
+  "credit": "G. Hüdepohl (atacamaphoto.com)/ESO",
+  "credit_links": [
+    {
+      "text": "atacamaphoto.com",
+      "url": "http://atacamaphoto.com"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_start_approx_s": 13,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "changes": "静音节选、叠加署名、H.264 转码",
+  "page_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/#play/ref-107",
+  "mp4_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-107.mp4",
+  "mp4_path": "media/ref-107.mp4",
+  "api_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/api/ref-107.json",
+  "poster_path": "media/ref-107.jpg",
+  "poster_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-107.jpg",
+  "studio_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/studio.html?move=推进",
+  "plan_url": null,
+  "plan_path": null,
+  "sha256": "200ab6d4f1b501ccd4561bc9f7446db3c196dc3744c2c89004a4262919c94036",
+  "bytes": 3249443,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio": false,
+  "duration_s": 5.96,
+  "fps": 25.0,
+  "frames": 149
+}

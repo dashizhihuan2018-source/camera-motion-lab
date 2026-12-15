@@ -1,0 +1,49 @@
+{
+  "id": "ref-110",
+  "title": "塔群 · 近墙切过",
+  "collection": "global",
+  "space": "立面",
+  "move": "横移",
+  "place": "智利 · 帕拉纳尔",
+  "at": "原片约 00:10 起 · Drone flight over Paranal",
+  "how": "暗部前墙压住下沿，后方建筑与明亮天空形成对比。",
+  "rhythm": "持续横移，选择近墙不再遮挡主入口的位置切出。",
+  "preview_type": "原片节选",
+  "is_source_excerpt": true,
+  "source_url": "https://www.eso.org/public/videos/paranal-droneaerial2016a/",
+  "studio_path": "studio.html?move=横移",
+  "en": "Drone flight over Paranal",
+  "credit": "ESO/ G. Hüdepohl",
+  "credit_links": [
+    {
+      "text": "G. Hüdepohl",
+      "url": "http://www.atacamaphoto.com/"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_start_approx_s": 10,
+  "source_size": [
+    1920,
+    1080
+  ],
+  "changes": "静音节选、叠加署名、H.264 转码",
+  "page_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/#play/ref-110",
+  "mp4_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-110.mp4",
+  "mp4_path": "media/ref-110.mp4",
+  "api_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/api/ref-110.json",
+  "poster_path": "media/ref-110.jpg",
+  "poster_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/media/ref-110.jpg",
+  "studio_url": "https://dashizhihuan2018-source.github.io/camera-motion-lab/studio.html?move=横移",
+  "plan_url": null,
+  "plan_path": null,
+  "sha256": "4ba064721027f8cf92298bf9b7a5655460d397cb620ce479446076dd9f7e99e9",
+  "bytes": 3277718,
+  "width": 1920,
+  "height": 1080,
+  "codec": "H.264",
+  "audio": false,
+  "duration_s": 5.96,
+  "fps": 25.0,
+  "frames": 149
+}
