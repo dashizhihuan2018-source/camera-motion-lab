@@ -22,19 +22,63 @@ function rod(o,a,b,r,m){
  x.quaternion.setFromUnitVectors(V(0,1,0),dir.normalize());
 }
 function clear(o){o.traverse(c=>{c.geometry?.dispose();[c.material].flat().forEach(m=>{if(m){for(let d of Object.values(m))if(d?.isTexture)d.dispose();m.dispose()}})});o.removeFromParent()}
-function marker(){
- const g=new T.Group();g.name='Spatial_notes';
- // Coordinate references only. No building or site geometry.
- const h=mat(0x23404b),gold=plain(0xefa86e),light=plain(0x7cdecf);
- for(const r of [1,5,10,15])mesh(g,new T.TorusGeometry(r,.027,6,112),h).rotation.x=-Math.PI/2;
- for(let j=0;j<36;j++){
-  const a=j*Math.PI/18,p=V(Math.cos(a),0,Math.sin(a));
-  rod(g,p.clone().multiplyScalar(9.7),p.clone().multiplyScalar(j%9===0?10.65:10.1),.027,j%9===0?gold:light)
+function marker(kind=plan.diagram){
+ const g=new T.Group();g.name='Blocking_guides';
+ const stone=mat(0x82919e),dark=mat(0x323f4d),lit=plain(0xffb468),aqua=plain(0x83cfc6);
+ const block=(x,y,z,w,h,d,m=stone)=>mesh(g,new T.BoxGeometry(w,h,d),m,V(x,y,z));
+ const disc=(r,y,height,m,x=0,z=0)=>mesh(g,new T.CylinderGeometry(r,r,height,96),m,V(x,y,z));
+ const ring=(r,y,m,w=.035)=>mesh(g,new T.TorusGeometry(r,w,6,96),m,V(0,y,0)).rotation.x=-Math.PI/2;
+ block(0,-.13,0,kind===3?150:54,.2,kind===3?150:54,mat(0x212933));
+ for(let i=-12;i<=12;i++){
+  block(i*2,-.022,0,.014,.01,50,dark);
+  block(0,-.022,i*2,50,.01,.014,dark)
  }
- for(let j=0;j<=6;j++){
-  mesh(g,new T.TorusGeometry(.35+j*.025,.03,6,40),j===6?gold:light,V(0,j,0)).rotation.x=-Math.PI/2
+ if(kind===0||kind===3||kind===-1){
+  for(let j=0;j<4;j++)disc(12-j*.38,.03+j*.08,.09,stone);
+  disc(10.5,.31,.06,mat(0x1b5362));ring(10.5,.37,lit);
+  for(let i=0;i<9;i++)ring(1+i,.35,i%3?dark:aqua,.013);
+  for(let i=0;i<28;i++){
+   const a=i*Math.PI/14;
+   const p=t=>V(Math.sin(a)*(5-3*t),.35+8*t*(1-t),Math.cos(a)*(5-3*t));
+   const curve=new T.CatmullRomCurve3(Array.from({length:11},(_,j)=>p(j/10)));
+   mesh(g,new T.TubeGeometry(curve,20,.027,5,false),aqua)
+  }
+  for(let i=0;i<7;i++)ring(.6-i*.04,.6+i*.94,i===6?lit:aqua);
+  rod(g,V(),V(0,6.3,0),.034,lit);mesh(g,new T.OctahedronGeometry(.38),lit,V(0,3,0))
+ }else if(kind===1||kind===4||kind===7){
+  const width=kind===4?3.7:2.8;
+  for(let i=-5;i<=5;i++){
+   const z=i*3;
+   if(kind===1&&Math.abs(i)>1)continue;
+   for(let side of [-1,1]){
+    if(kind===7)continue;
+    const x=side*width;
+    block(x,3,z,.5,6,.65,stone);
+    block(x,.5,z,.52,.15,.67,lit);
+    if(kind===4)mesh(g,new T.IcosahedronGeometry(1.65,0),mat(0x48625f),V(x,6,z));
+   }
+   if(kind===1)block(0,5.8,z,width*2,.4,.65,dark)
+  }
+  if(kind===7){
+   for(let j=-4;j<=4;j++)block(j*3+1.5,3,2,.48,6,.55);
+   block(0,6,2,28,.4,.6,dark)
+  }
+  for(let i of [-1,1])block(i*width,.01,0,.052,.016,48,aqua);
+  for(let i=0;i<6;i++)block(0,.65+i,-17,7-i,.64,3,i===3?lit:stone)
+ }else{
+  const radius=kind===5?2.6:4.4;
+  for(let i=0;i<10;i++){
+   disc(radius-.07*i,.25+i*.5,.45,i===5?lit:stone);
+   ring(radius-.07*i,.5+i*.5,dark);
+  }
+  disc(radius*.5,4.98,.06,dark);
+  for(let j=0;j<48;j++){
+   let a=Math.PI*j/24;
+   block(radius*Math.sin(a),2.4,radius*Math.cos(a),.11,4.8,.13,j%6===0?lit:dark)
+  }
+  for(let j=0;j<5;j++)ring(5+j*1.6,.02,j%2?dark:aqua,.023);
+  for(let i of [-1,1])for(let j=0;j<4;j++)block(i*(7+j*2),1,-6-j,1.6,2,2.3,dark)
  }
- rod(g,V(),V(0,6,0),.018,light);mesh(g,new T.OctahedronGeometry(.24),gold,V(0,3,0));
  return g
 }
 function lab(){
@@ -164,7 +208,7 @@ function toggle(){if(playing)return stop();if(frame===frames-1)jump(loop?offset(
 function saveFile(data,name,type){
  const link=document.createElement('a'),url=URL.createObjectURL(new Blob([data],{type}));link.download=name;link.href=url;link.click();setTimeout(()=>URL.revokeObjectURL(url),30000)
 }
-function snapshot(){return {stage:plan.stage,title:plan.title||'运镜预演',fps,model:sha?loaded:null,sha256:sha||null,space:'GLB metres +Y up -Z forward',shots}}
+function snapshot(){return {diagram:plan.diagram,stage:plan.stage,title:plan.title||'运镜预演',fps,model:sha?loaded:null,sha256:sha||null,space:'GLB metres +Y up -Z forward',shots}}
 function edit(action){
  stop();const old=JSON.stringify({shots,idx});
  try{
@@ -241,7 +285,7 @@ $('json').onchange=async e=>{
   check(p);
   if(p.sha256&&p.sha256!==sha)throw Error('请先加载与分镜摘要匹配的 GLB');
   for(const s of p.shots)for(let i=0;i<s.frames;i++)pose(s,i);
-  if(!sha&&p.stage==='markers')setModel(marker(),[],'','');
+  if(!sha&&p.stage==='markers')setModel(marker(p.diagram??-1),[],'','');
   if(!sha&&p.stage==='demo'){setModel(lab(),[],'','');origin.set(0,1.9,0);radius=2.85}
   plan=p;fps=p.fps;shots=p.shots;undo=[];rebuild(0,true);put('status','已打开分镜 · 请检查坐标与场景是否对齐')
  }catch(err){error(err)}
@@ -292,7 +336,7 @@ window.api={plan:snapshot,seek:i=>{stop();jump(i)},jpg:i=>{
  if(embedded)await loadGLB(Uint8Array.from(atob(embedded),c=>c.charCodeAt(0)).buffer,plan.model,!!shots.length);
  else{
   if(shots.length&&plan.stage!=='demo'){
-   plan.stage='markers';setModel(marker(),[],'','');put('status','仅运镜示意 · 中心标尺与距离环用于空间定位，未绑定场景模型')
+   plan.stage='markers';setModel(marker(),[],'','');put('status','仅运镜示意 · 抽象几何仅供观察视差，不代表真实建筑或场地')
   }else{
    plan.stage='demo';setModel(lab(),[],'','');origin.set(0,1.9,0);radius=2.85;if(!shots.length)shots=(exercise?[exercise]:['推进','环绕','升起','拉远']).map(preset);
    put('status','练习场景 · 载入本地 GLB 后可自动生成首轮分镜，也可以保留已有机位')
