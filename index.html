@@ -1,0 +1,21 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="在浏览器中预演 GLB 运镜。拆解东南大学双校区漫游分镜，检索电影摄影、实景航拍与科学可视化原片。">
+<title>运镜工作台 · Camera Motion Lab</title><link rel="stylesheet" href="main.css"><link rel="icon" href="logo.svg"></head>
+<body><header><nav class="wrap"><a href="./" class="brand"><img src="logo.svg" alt="" width="32">运镜工作台</a><a href="#cases">双校区案例</a><a href="#library">全球素材库</a><a href="studio.html">GLB 预演 <span>↗</span></a><a class="git" href="https://github.com/dashizhihuan2018-source/camera-motion-lab" target="_blank" rel="noopener">GitHub ↗</a></nav></header>
+<main><section class="hero"><div class="wrap heroIn"><div class="copy"><small><i></i> CAMERA MOTION LAB</small><h1>运镜工作台<span>.</span></h1>
+<p>把机位、视线与节奏放在一起看。<br>载入自己的 GLB，在三维空间里排练下一镜。</p>
+<div class="actions"><a class="primary" href="studio.html">进入预演台 <b>↗</b></a><a class="ghost" href="#library">浏览素材库 <b>↓</b></a></div>
+<div class="note">模型仅在本机处理　/　支持导出轨迹 GLB</div></div>
+<div class="heroDemo"><div id="art" aria-label="环绕练习的动态机位示意图"></div>
+<div class="transport"><button id="play" aria-label="播放示意轨迹">▶</button><strong>环绕</strong><input type="range" id="scrub" aria-label="环绕轨迹进度" min="0" max="95" value="31"><output id="time"></output><a href="studio.html?move=环绕" title="进入三维练习">试镜 ↗</a></div></div>
+</div></section>
+<section id="cases" class="wrap"><small>01　/　SHOT STUDIES</small><h2>双校区漫游<span id="ncase"></span></h2>
+<p>东南大学 · 四牌楼与九龙湖。仅展示分镜与相对机位，建筑定稿后再进行 UE5 渲染。</p>
+<div class="cards" id="casesGrid"></div><button id="all" class="ghost" aria-expanded="false">展开全部分镜 ↓</button></section>
+<section id="library" class="wrap"><small>02　/　GLOBAL REFERENCES</small><h2>全球素材库<span id="nref"></span></h2>
+<p>按画面事件定位镜头。可前往原站看片或阅读摄影解析，站内练习使用独立设计的通用机位。</p>
+<div class="filters"><input id="search" placeholder="搜索片名、摄影师、场景或技巧…" type="search" aria-label="搜索参考"><select id="source" aria-label="来源类型"><option value="">全部来源</option><option>电影解析</option><option>实景航拍</option><option>可视化原片</option></select><select id="motion" aria-label="运动类型"><option value="">全部运镜</option></select><button id="reset">重置</button></div>
+<div class="stats" aria-live="polite"></div><div id="refs"></div></section></main>
+<footer class="wrap">CAMERA MOTION LAB　/　外部作品权利归原权利人。链接不授予下载、剪辑或商用许可。 <a href="THREE-LICENSE.txt">三维引擎许可 ↗</a></footer>
+<dialog id="details"><form method="dialog"><button aria-label="关闭">×</button></form><div id="info"></div></dialog>
+<script src="library.js"></script><script src="tracks.js"></script><script src="art.js"></script><script src="main.js"></script></body></html>
